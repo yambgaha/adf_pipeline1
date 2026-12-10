@@ -1,0 +1,16 @@
+{
+	"name": "adf-prd-001",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ab27ef47-4a72-4884-bb75-42cb4b4ee74d",
+		"tenantId": "2772513a-b854-40db-8cb7-757e3435d160"
+	}
+}
